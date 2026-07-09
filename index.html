@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clothing Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍️ Fashion Hub</h1>
+</header>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/25224620/2023/9/28/edb5ee76-4729-4f05-9813-9a482ba6b37b1695919325956FabindiaMenWhiteFloralOpaquePrintedCasualShirt1.jpg  " alt="Shirt">
+        <h3>Casual Shirt</h3>
+        <p>₹999</p>
+        <button onclick="addToCart('Casual Shirt',999)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://assets.digitalcontent.marksandspencer.app/image/upload/w_1024,q_auto,f_auto/SD_03_T28_4033A_F6_X_EC_0" alt="T-shirt">
+        <h3>T-Shirt</h3>
+        <p>₹499</p>
+        <button onclick="addToCart('T-Shirt',499)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://gap.cdn.csagdev.cz/zoh4eiLi/IMG/31536000/1Tb493kgROUJAmlmLylIXPTJ2oFjONgLipVn7nq7EYM/fill/3840/5121/sm/1/aHR0cHM6Ly9nYXAuY2RuLWJlLmNzYWdkZXYuY3ovY2F0YWxvZy9pdGVtLXBpY3R1cmVzLzYxMjk3YWY4LWNlY2YtNDIwYy1hYmRmLWQ2ZDg0MDQ3MWY5MjhjMTc1YzVkYTE3ZmVhMGZjMjliODdhYmQ5MGM4ODJmLTY0MDUyNC5qcGc=" alt="Jeans">
+        <h3>Jeans</h3>
+        <p>₹1499</p>
+        <button onclick="addToCart('Jeans',1499)">Add to Cart</button>
+    </div>
+
+</div>
+
+<div class="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cartList"></ul>
+    <h3 id="total">Total: ₹0</h3>
+</div>
+
+<script src="script.js"></script>
+</body><div class="card">
+    <img src="https://via.placeholder.com/150" alt="Shirt">
+    <h3>Casual Shirt</h3>
+    <p>₹999</p>
+    <button onclick="addToCart('Casual Shirt',999)">Add to Cart</button>
+    <button class="buy" onclick="buyNow('Casual Shirt',999)">Buy Now</button>
+</div>
+</html>
